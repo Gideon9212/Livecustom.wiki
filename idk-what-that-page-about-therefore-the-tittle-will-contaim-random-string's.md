@@ -12,7 +12,7 @@ when using Card.IsType with any specific special summon method like fusion/synch
 
 ```lua
     c:IsType(TYPE) --stardant istype
-    c:IsType(TYPE,SUMMON_TYPE,sc,tp) --Summon type istype
+    c:IsType(TYPE,sc,SUMMON_TYPE,tp) --Summon type istype
 ```
 
 similiar behavior apply with Card.IsRace and Card.IsAttribute.
