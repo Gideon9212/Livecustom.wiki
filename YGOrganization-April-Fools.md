@@ -10,7 +10,7 @@ This card's name becomes "Harpie Lady Sisters" while it is on the field or in th
 `120401002`  
 **Type**: Spell/Equip
 **Effect**: Equip only to a "Harpie" monster you control. If the equipped monster battles a monster, that monster's effect is negated. If this card is sent to the GY: You can target 1 "Harpie" monster in your GY; Special Summon it. You can only use this effect of "Hysteric Whip" once per turn.
-## Hysteric Whip
+## Fearsome Fire Blast
 `120401003`  
 **Type**: Spell/Quick-Play
 **Effect**: Activate only if you control a face-up "Harpie" Dragon monster. Halve the ATK and DEF of all monsters your opponent controls, also, if a "Harpie" monster you control battles an opponent's monster this turn, any battle damage it inflicts to your opponent is doubled.
