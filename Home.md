@@ -4,3 +4,4 @@ Here you'll find card profiles for all the cards you can play on the server, as 
 # Card Pages
 * [YGOrganization April Fools](https://github.com/Gideon9212/Livecustom/wiki/YGOrganization-April-Fools)
 * [Kuriboh Support](https://github.com/Gideon9212/Livecustom/wiki/Kuriboh-Support)
+* [Bessonth, the Doom Dragon](https://github.com/Gideon9212/Livecustom/wiki/Bessonth,-the-Doom-Dragon)
