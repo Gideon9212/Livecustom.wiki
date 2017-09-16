@@ -1,6 +1,6 @@
-Welcome to the Livecustom wiki!
-this will contaim all info about livecustom, please enjoy.
+Welcome to the Wiki for the G²YGO Custom Server!  
+Here you'll find card profiles for all the cards you can play on the server, as accepted through this repository. (WIP)
 
-small sumary
-* [about type](https://github.com/Gideon9212/Livecustom/wiki/idk-what-that-page-about-therefore-the-tittle-will-contaim-random-string's)
-* [filterboolfunction](https://github.com/Gideon9212/Livecustom/wiki/diferences)
+# Card Pages
+* [YGOrganization April Fools](https://github.com/Gideon9212/Livecustom/wiki/YGOrganization-April-Fools)
+* [Kuriboh Support](https://github.com/Gideon9212/Livecustom/wiki/Kuriboh-Support)
