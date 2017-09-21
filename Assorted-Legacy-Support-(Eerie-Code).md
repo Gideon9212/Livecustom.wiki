@@ -57,15 +57,15 @@ If this card in the Monster Zone is destroyed: You can place this card in your P
 All Pendulum monsters you control gain 300 ATK and DEF for each monster this card points to. Once per chain, during damage calculation, if a Pendulum monster you control battles a monster your opponent controls and this card points to both monsters: You can have that Pendulum monster gain the ATK of all monsters this card points to during that damage calculation only, except the battling monsters.
 ## Odd-Eyes Catastrophe
 `515220067`  
-**Type**: Spell
+**Type**: Spell  
 **Effect**: If you control no monsters in your Main Monster Zone that were originally in your Extra Deck: Reduce your LP to 100, then target 2 Pendulum Summoned Pendulum monsters you control (1 Tuner and 1 non-Tuner); banish those targets, and if you do, Special Summon from your Extra Deck 1 Dragon Fusion Monster, 1 Dragon Synchro Monster and 1 Dragon Xyz Monster that would use both targets on the field as materials, then attach the top 2 cards of your Deck to that Xyz Monster (These summons are treated respectively as a Fusion Summon, a Synchro Summon and an Xyz Summon. If the targets' levels are different, you can either treat the one with the lower Level as having a Level equal to the other, or treat them both as having a Level equal to the sum of their Levels, for the Xyz Summon only.) You can only activate 1 "Odd-Eyes Catastrophe" per turn.
 ## Creation Pendulumgraph
 `515220068`  
-**Type**: Spell/Continuous
+**Type**: Spell/Continuous  
 **Effect**: Your opponent cannot Tribute Pendulum monsters you control. If a Pendulum monster(s) you control leaves the field: You can add 1 of those monster(s) to your hand. You can only use this effect of "Creation Pendulumgraph" once per turn.
 ## Phantom Knights' Hallowed Grounds
 `515220073`  
-**Type**: Spell/Field
+**Type**: Spell/Field  
 **Effect**: All DARK monsters you control gain 300 ATK and DEF. You can activate 1 of these effects, depending on the number of your "Phantom Knights" cards with different names in the GY or banished:  
 ● 3+: Send 1 "Phantom Knights" card from your Deck to the GY.  
 ● 5+: Add 1 "The Phantom Knights" card from your GY or face-up in your Extra Deck to your hand.  
@@ -74,17 +74,17 @@ All Pendulum monsters you control gain 300 ATK and DEF for each monster this car
 You can only use 1 effect of "Phantom Knights' Hallowed Grounds" per turn, and only once per turn.  
 ## Predapatio
 `515220075`  
-**Type**: Spell/Field
+**Type**: Spell/Field  
 **Effect**: All monsters on the field with a Predator Counter lose 200 ATK and DEF for each Predator Counter on the field. You can remove 2 Predator Counters from anywhere on the field; Add 1 "Predap" Spell/Trap from your Deck or GY to your hand, except "Predapatio". If exactly 1 "Predaplant" monster is Special Summoned on your side of the field: You can place 1 Predator Counter, or 2 if that "Predaplant" monster was Special Summoned from the GY, on monster(s) your opponent controls, and if you do, any of these monsters that were Level 2 or higher become Level 1 as long as they have a Predator Counter. You can only use each effect of "Predapatio" once per turn.
 ## Supreme Pendulumgraph
 `515220091`  
-**Type**: Trap/Continuous
+**Type**: Trap/Continuous  
 **Effect**: The activation and effects of "Supreme King" Pendulum Monsters and "Supreme King Dragon" monsters you control cannot be negated. While you control "Supreme King Z-ARC", you can Special Summon monsters from your Extra Deck to any of your Main Monster Zones in the same column as, or in columns adjacent to "Supreme King Z-ARC", also you cannot Special Summon monsters, except DARK Dragon monsters.
 ## Phantom Knights' Torn Banner
 `515220092`  
-**Type**: Trap
+**Type**: Trap  
 **Effect**: Target 1 of your banished "Phantom Knights" cards, except "Phantom Knights' Torn Banner": shuffle it into the Deck. You can banish this card from your GY: immediately after this effect resolves, Xyz Summon a DARK Xyz Monster from your GY, using only "The Phantom Knights" monsters you control as Xyz Materials. If the monster Xyz Summoned by this card would leave the field, return it to the Extra Deck instead. You can only use this effect of "Phantom Knights' Torn Banner" once per turn.
 ## Predapull
 `515220093`  
-**Type**: Trap/Continuous
+**Type**: Trap/Continuous  
 **Effect**: When a card with a Predator Counter(s) leaves the field, place its Predator Counters on this card. Once per turn: You can target 1 face-up monster on the field; move 1 Predator Counter from this card to that target, and if it is Level 2 or higher, it becomes Level 1 as long as it has a Predator Counter. If this face-up card on the field would be destroyed, except by its own effect, you can remove 1 Predator Counter from anywhere on the field instead. Once per turn, during your Standby Phase, pay 500 LP or destroy this card. You can only control 1 face-up "Predapull".
