@@ -34,3 +34,7 @@ If the controller of a "The Agent" monster would take damage from a battle invol
 **Type**: Fairy/Synchro/Effect **Attribute**: LIGHT **Level**: 10 **ATK**: 3100 **DEF**: 2500  
 **Monster Effect**: 1 Fairy Tuner + 1+ non-Tuner monsters  
 Cannot be targeted by card effects. When this card is Synchro Summoned: You can shuffle all of your banished "The Agent" monsters into the deck; gain 300 LP for each. Once per turn: You can pay 1000 LP and target 1 card on the field; banish it. This card's name is treated as "Sanctuary in the Sky" while face-up on the field. 
+## Total Eclipse
+`515310058`  
+**Type**: Trap  
+**Effect**: Banish 1 "Master Hyperion" you control until the End Phase; this turn, all "The Agent" monsters you control are unaffected by Spell/Trap effects. If "The Sanctuary in the Sky" is on the field when this card is activated, they are also unaffected by Monster effects.
